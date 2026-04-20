@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+ <!-- purposes: This is the home page to Ella Hair Studio
+      written: 11.03.26-->
+ <html lang = "en">
+    
+    <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device=width, initial-scale=1.0">
+    <meta name = "description" content = "Home webpage, display background info etc.">
+    <meta name = "keywords" content = "hair,business">
+    <title> Ella Hair Studio </title>
+    <link rel = "stylesheet" href = "stylescss/styles.css">
+    <link rel = "icon" href = "images/favicon.ico" type = "image/gif" sizes = "16x16">
+
+    <style>
+           .flexbox 
+           {
+               display: flex;
+               align-items: flex-start;
+               flex-wrap: nowrap;
+               gap: 1em;
+               list-style-type: none;
+           }
+           .flexbox li
+           {
+               flex-grow: 1;
+               flex-shrink: 1;
+           }
+           .cards
+           {
+               display: flex;
+               flex-wrap: wrap;
+               align-items: flex-start;
+               flex-direction: row;
+               max-height: 100vh;
+           }
+           .cards img
+           {
+               margin: 5px;
+               border: 3px solid #000;
+               box-shadow: 3px 3px 8px 0px;
+               max-width: 23vw;
+           }
+    </style>
+
+    </head>
+
+<body>
+
+     <header>
+          <img style = "float:left; margin-right:10px;" src = "images/android-chrome-192x192.png" alt = "logo" width = "110">
+          <h1> <i> <u> Ella Hair Studio </u></i> </h1>
+     </header>
+     
+     <nav>
+          <ul class = "flexbox">
+               <li><a href = "index.html">Home</a></li>
+               <li><a href = "products.html">Products</a></li>
+               <li><a href = "services.html">Services</a></li>
+               <li><a href = "contact.html">Contact Us</a></li>
+          </ul>
+     </nav>
+     <a id = "top"></a>
+    <a href = "#bottom">Go To Bottom Page</a>
+     <h2>Mens Section</h2>
+    <section class = "cards">
+
+     <h2>Mens Haircut:</h2>
+     <img src = "images/haircutmen.jpeg" alt = "Mens Haircut">
+     <h2>Bleach Mens:</h2>
+     <img src = "images/bleachmenshair.jpg" alt = "Bleach Mens">
+     <h2>Perm Mens:</h2>
+     <img src = "images/permhairmens.jpg" alt = "Perm Mens">
+
+    </section>
+
+     <h2>Womens Section</h2>
+    <section class = "cards">
+      <h2>Blowdry:</h2>
+      <img src = "images/blowdrywomens.jpg" alt = "Blowdry Womens">
+      <h2>Cut:</h2>
+      <img src = "images/cutwomenshair.jpg" alt = "Cut Womens">
+      <h2>Upstyle:</h2>
+      <img src = "images/upstylewomens.webp" alt = "Upstyles Womens">
+      <h2>Highlights:</h2>
+      <img src = "images/highlightswomens.jpg" alt = "Highlights Womens">
+      <h2>Lowlights:</h2>
+      <img src = "images/lowlightswomens.jpg" alt = "Lowlights Womens">
+      <h2>Root Colour:</h2>
+      <img src = "images/rootcolourwomens.jpg" alt = "Root Colour Womens">
+    </section>
+</body>
+
+    <footer>
+        <a id = "bottom"></a>
+        <a href = "#top">Go to Top</a>
+        <img class = "floatImage" src = "images/android-chrome-192x192.png" alt = "logo" height = "30" width = "30">
+        <p>&copy;Ella Hair Studio</p>
+    </footer>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+ <!-- purposes: This is the home page to Ella Hair Studio
+      written: 11.03.26-->
+ <html lang = "en">
+    
+    <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device=width, initial-scale=1.0">
+    <meta name = "description" content = "Home webpage, display background info etc.">
+    <meta name = "keywords" content = "hair,business">
+    <title> Ella Hair Studio </title>
+    <link rel = "stylesheet" href = "stylescss/styles.css">
+    <link rel = "icon" href = "images/favicon.ico" type = "image/gif" sizes = "16x16">
+
+    <style>
+           .flexbox 
+           {
+               display: flex;
+               align-items: flex-start;
+               flex-wrap: nowrap;
+               gap: 1em;
+               list-style-type: none;
+           }
+           .flexbox li
+           {
+               flex-grow: 1;
+               flex-shrink: 1;
+           }
+           .images
+           {
+               display: flex;
+               flex-wrap: wrap;
+               align-items: flex-start;
+               flex-direction: row;
+               max-height: 100vh;
+               width: 30%;
+               height: 20%;
+           }
+           .images img
+           {
+               margin: 5px;
+               border: 3px solid #000;
+               box-shadow: 3px 3px 8px 0px;
+               max-width: 23vw;
+               width: 30%;
+               height: 20%;
+           }
+    </style>
+
+    </head>
+
+    <body>
+
+        <header>
+          <img style = "float:left; margin-right:10px;" src = "images/android-chrome-192x192.png" alt = "logo" width = "110">
+          <h1> <i> <u> Ella Hair Studio </u></i> </h1>
+          <h1>College Assignment</h1>
+          
+        </header>
+     
+     
+        <nav>
+          <ul class = "flexbox">
+               <li><a href = "index.html">Home</a></li>
+               <li><a href = "products.html">Products</a></li>
+               <li><a href = "services.html">Services</a></li>
+               <li><a href = "contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <a id = "top"></a>
+        <a href = "#bottom">Go To Bottom Page</a>
+
+    
+        <main>
+            <article>
+            <h2> About Our Business </h2>
+            Welcome to Ella Hair Studio. To give you a brief understanding of this place
+            I will show you a couple awards we have recieved for our work and the many
+            accomplishments we have made. But first I will give you a brief description of
+            how we are as people. We work closely with other hair salons to get a 
+            perspective of how they deal with difficult situations. By getting all this 
+            knowledge we tend to take every action we can to make sure it is a calming 
+            and peaceful environment, not only for us but for all of the clients we have come in.
+            we assure you that we can handle situations such as being able to provide the disabled
+            an easy way to get their hair done and relax, kids section at the front for parents
+            who can't not take their kids somewhere,  etc. In general, we are here to make you feel welcome,
+            relax, and have a nice and enjoying time.
+            </article>
+             <h2> Our Awards </h2>
+            <p class = "images">
+                <img src = "images/award1.webp" alt = "logo" >
+                <img src ="images/award2.jpg" alt = "logo" >
+                <img src = "images/award3.webp" alt = "logo">
+            </p>
+            <p>
+            The first award was given to us as an award for "Best interesting and craziest hairdo"
+            This award was one of our most memorable as of course it was our very own first award
+            ever at the start of our business.
+            The second award we got a small prize as we were nominated but never made it fully. 
+            We got nominated for the best beauty/hair salon, and besides not winning it, it was quite 
+            an experience to be there with so many other hairdressers with so much insight to how
+            others work and what their tricks are to get the best styles, colours and designs that
+            you can do in hair.
+            The third award was given to us as a recognition of small busniesses and salons and we
+            managed to win first place.
+            We are so grateful for the oppertunities we have had and hope there are more to come.
+            </p>
+     
+        </main>
+ </body>
+
+
+
+    <footer>
+        <a id = "bottom"></a>
+        <a href = "#top">Go to Top</a>
+        <img class = "floatImage" src = "images/android-chrome-192x192.png" alt = "logo" height = "30" width = "30">
+        <p>&copy;Ella Hair Studio</p>
+    </footer>
+
+ </html>

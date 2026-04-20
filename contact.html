@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+ <!-- purposes: This is the home page to Ella Hair Studio
+      written: 11.03.26-->
+ <html lang = "en">
+    
+    <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device=width, initial-scale=1.0">
+    <meta name = "description" content = "Home webpage, display background info etc.">
+    <meta name = "keywords" content = "hair,business">
+    <title> Ella Hair Studio </title>
+    <link rel = "stylesheet" href = "stylescss/styles.css">
+    <link rel = "icon" href = "images/favicon.ico" type = "image/gif" sizes = "16x16">
+
+    <style>
+           .flexbox 
+           {
+               display: flex;
+               align-items: flex-start;
+               flex-wrap: nowrap;
+               gap: 1em;
+               list-style-type: none;
+           }
+           .flexbox li
+           {
+               flex-grow: 1;
+               flex-shrink: 1;
+           }
+    </style>
+
+    </head>
+
+<body>
+
+     <header>
+          <img style = "float:left; margin-right:10px;" src = "images/android-chrome-192x192.png" alt = "logo" width = "110">
+          <h1> <i> <u> Ella Hair Studio </u></i> </h1>
+     </header>
+     
+     <nav>
+          <ul class = "flexbox">
+               <li><a href = "index.html">Home</a></li>
+               <li><a href = "products.html">Products</a></li>
+               <li><a href = "services.html">Services</a></li>
+               <li><a href = "contact.html">Contact Us</a></li>
+          </ul>
+     </nav>
+<a id = "top"></a>
+    <a href = "#bottom">Go To Bottom Page</a>
+     <main>
+          <section>
+               <h2>Please enter the following information:</h2>
+               <form action = "https:/foo.com" method = "get">
+
+                    <label for = "first_name">First Name :<span class = "required">*</span></label>
+                    <input type = "text" name = "first_name" id = "first_name" autofocus required><br>
+
+                    <label for = "last_name">Last Name :<span class = "required">*</span></label>
+                    <input type = "text" name = "last_name" id = "last_name" required><br>
+
+                    <label for = "email">Email : <span class = "required">*</span></label>
+                    <input type = "email" name ="email" id = "email" required placeholder = "example@gmail.com"><br>
+
+                    <label for="gender"> Gender :</label>
+                    <input type = "radio" id = "male" value = "Male"> Male
+                    <input type = "radio" id = "female" value = "Female"> female
+                    <input type = "radio" id = "other" value = "Other" checked> Other <br>
+
+                    <label for = "internet"> Heard of us: </label>
+                    <fieldset>
+                         <input type = "checkbox" id = "internet" name = "internet" value = "internet" checked> Internet <br>
+                         <input type = "checkbox" class = "margin1" id = "hear" name = "friend" value = "friend"> Friend <br>
+                         <input type = "checkbox" class = "margin1" id = "hear2" name = "Add" value = "Add"> Others <br>
+                    </fieldset>
+
+                    <label for = "message">Query :</label>
+                    <textarea rows = "6" id = "message" name = "message" 
+                    placeholder = "Your message must be less that 200 characters long"
+                    data-maxLength ="200"></textarea><br>
+                    <input type ="submit" name = "submit" id = "button" value = "Submit">
+                    <input type = "reset" name = "reset" id = "reset">
+
+               </form>
+          </section>
+     </main>
+
+     <section class = "videoContent">
+
+          <h2>Neighbouring activities and buildings video and Google Maps location</h2>
+          <iframe width="600" height = "500" src = "https://www.youtube.com/watch?v=5femKnrq9ZQ;"></iframe>
+
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2348.273132986066!2d-8.09774372272047!3d53.944656272468706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x485e85eacfb066c9%3A0x2fd3c7aa5d3c5349!2sElla%20Hair!5e0!3m2!1sen!2sie!4v1776682766639!5m2!1sen!2sie" 
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+          <aside>
+          <h2>If you want to access any other page : </h2>
+          <ul>
+               <li><a href = "index.html">Home Page</a></li>
+               <li><a href =  "products.html">Products</a></li>
+               <li><a href = "services.html">Services</a></li>
+               <li><a href = "contact.html">Contact Us</a></li>
+          </ul>
+          <h2>If you need our contact info and where to find us :</h2>
+          <ol start = "1">
+               <li>Email: ellahairstudio@gmail.com</li>
+               <li>Instagram: ellahair</li>
+          </ol>
+          
+          </aside>
+
+     </section>
+
+     
+ </body>
+  <footer>
+    <a id = "bottom"></a>
+    <a href = "#top">Go to Top</a>
+    <img class = "floatImage" src = "images/android-chrome-192x192.png" alt = "logo" height = "30" width = "30">
+    <p>&copy;Ella Hair Studio</p>
+ </footer>
+
+ </html>

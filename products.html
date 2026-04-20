@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+ <!-- purposes: This is the home page to Ella Hair Studio
+      written: 11.03.26-->
+ <html lang = "en">
+    
+    <head>
+
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device=width, initial-scale=1.0">
+    <meta name = "description" content = "Home webpage, display background info etc.">
+    <meta name = "keywords" content = "hair,business">
+    <title> Ella Hair Studio </title>
+    <link rel = "stylesheet" href = "stylescss/styles.css">
+    <link rel = "icon" href = "images/favicon.ico" type = "image/gif" sizes = "16x16">
+
+    <style>
+           .flexbox 
+           {
+               display: flex;
+               align-items: flex-start;
+               flex-wrap: nowrap;
+               gap: 1em;
+               list-style-type: none;
+           }
+           .flexbox li
+           {
+               flex-grow: 1;
+               flex-shrink: 1;
+           }
+           .products
+           {
+               display: flex;
+               justify-content: space-between;
+               align-items: flex-start;
+               background-color: blanchedalmond;
+               padding: 20px;
+               flex-direction: row;
+               max-height: 100vh;
+           }
+           .products img
+           {
+               flex: 1;
+               margin: 0 10px;
+               background-color: blanchedalmond;
+               padding: 10px;
+               border: 3px solid #000;
+               box-shadow: 3px 3px 8px 0px;
+               max-width: 23vw;
+           }
+    </style>
+
+    </head>
+
+<body>
+
+     <header>
+          <img style = "float:left; margin-right:10px;" src = "images/android-chrome-192x192.png" alt = "logo" width = "110">
+          <h1> <i> <u> Ella Hair Studio </u></i> </h1>
+     </header>
+
+     <nav>
+          <ul class = "flexbox">
+               <li><a href = "index.html">Home</a></li>
+               <li><a href = "products.html">Products</a></li>
+               <li><a href = "services.html">Services</a></li>
+               <li><a href = "contact.html">Contact Us</a></li>
+          </ul>
+     </nav>
+     <a id = "top"></a>
+    <a href = "#bottom">Go To Bottom Page</a>
+     <section class = "products">
+          <h2>Products</h2>
+          <img src = "images/el3ven.jpg" alt = "Eleven">
+          <p>On the left here we have the product "EL3VEN". We have many good 
+             experiences with this brand and it has a great variety of
+             different shampoo's etc. that you can chose to suit ur hair type.
+             We sell this product at our salon for an average price of €23.00 
+             depending on which products you would like.
+             If you want more information on their brand and the different
+             options that they have <a href = "https://elevenaustralia.ie/">...Read More</a>
+          </p>
+          <p>On the right, we offer "Olaplex" products. This brand is specifically
+             aimed for clients who have dry/damaged/unhealthy hair, as this product
+             helps strengthen and restore your hair back into being healthy.
+             We sell this product for approximately €20 - €35, again depending
+             on which product is specifically bought.
+             If you want more information on their brand and the different
+             options that they have <a href = "https://es.olaplex.com/en">...Read More</a>
+          </p>
+          <img src = "images/olaplex.jpg" alt = "Olaplex">
+          
+     </section>
+     <section class = "products">
+          <h2>Products</h2>
+          <img src = "images/moroccanoil.png" alt = "Moroccan Oil">
+          <p>On the left we offer "Moroccan Oil" in the salon. We use this
+             product quite a lot in our salon as it's very good for moisturising
+             and creating strong bonds in your hair so that it protects from damage 
+             and getting dry easily. Although we have moved our focus to EL3EVEN this
+             product has always been with us in the salon.
+             We price Moroccan Oil at numbers between €15 - €40 maybe
+             more maybe less, again depending on the type of product.
+             If you want more information on their brand and the different
+             options that they have <a href ="https://eu.moroccanoil.com/">...Read More</a>
+          </p>
+          <p>On the right hand side we have quite a few L'oreal products.
+             L'Oreal improves hydration/texture in your hair and it also
+             reduces the frizz you could get after drying your hair etc.
+             The price of these products in our salon is between €15 and €30
+             depending on different types of product.
+             If you want more information on their brand and the different
+             options that they have <a href = "https://www.loreal-paris.co.uk/hair">...Read More</a>
+          </p>
+          <img src = "images/loreal.jpg" alt = "L'Oreal">
+     </section>
+
+</body>
+
+     <footer>
+          <a id = "bottom"></a>
+          <a href = "#top">Go to Top</a>
+          <img class = "floatImage" src = "images/android-chrome-192x192.png" alt = "logo" height = "30" width = "30">
+          <p>&copy;Ella Hair Studio</p>
+      </footer>
+
+
+</html>
